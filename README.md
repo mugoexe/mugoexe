@@ -1,20 +1,12 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" width="100%" alt="Muharrem Ünal — @mugoexe AI & Full-Stack Developer" />
-
-<br />
+<img src="./assets/hero-banner.svg" width="100%" alt="MUGO.EXE — AI & Full-Stack Developer" />
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/muharrem-%C3%BCnal-6331632b7/">
-    <img src="https://img.shields.io/badge/LinkedIn-Muharrem_%C3%9Cnal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.instagram.com/print.mugo/">
-    <img src="https://img.shields.io/badge/Instagram-@print.mugo-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="mailto:muharremuunal@gmail.com">
-    <img src="https://img.shields.io/badge/Email-muharremuunal%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=mugoexe&label=Profile%20Views&color=7c3aed&style=for-the-badge" alt="Profile Views" />
+  <a href="https://www.linkedin.com/in/muharrem-%C3%BCnal-6331632b7/"><img src="https://img.shields.io/badge/LinkedIn-MUGO-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/print.mugo/"><img src="https://img.shields.io/badge/Instagram-@print.mugo-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="mailto:muharremuunal@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=mugoexe&label=Views&color=7c3aed&style=for-the-badge" alt="Profile Views" />
 </p>
 
 </div>

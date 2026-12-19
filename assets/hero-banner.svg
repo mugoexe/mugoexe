@@ -1,108 +1,91 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 250" width="920" height="250" role="img" aria-label="Muharrem Ünal - MUGOEXE AI and Full-Stack Developer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 216" width="920" height="216" role="img" aria-label="MUGO.EXE — AI and Full-Stack System Builder">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090d16"/>
-      <stop offset="52%" stop-color="#121328"/>
-      <stop offset="100%" stop-color="#1b1336"/>
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="50%" stop-color="#131629"/>
+      <stop offset="100%" stop-color="#0d1117"/>
     </linearGradient>
     <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#00f7ff"/>
-      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="50%" stop-color="#a855f7"/>
       <stop offset="100%" stop-color="#ec4899"/>
     </linearGradient>
-    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#00f7ff" stop-opacity="0.45"/>
-      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#ec4899" stop-opacity="0.45"/>
+    <linearGradient id="lineLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f7ff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#00f7ff" stop-opacity="0.5"/>
     </linearGradient>
-    <radialGradient id="glowCyan" cx="82%" cy="35%" r="42%">
-      <stop offset="0%" stop-color="#00f7ff" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#00f7ff" stop-opacity="0"/>
+    <linearGradient id="lineRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="centerGlow" cx="50%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#00f7ff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowViolet" cx="18%" cy="85%" r="48%">
-      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.20"/>
-      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
     </pattern>
   </defs>
 
   <style>
-    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Helvetica, Arial, sans-serif; }
     .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
-    @keyframes pulseDot {
+    @keyframes pulseOpacity {
       0%, 100% { opacity: 1; }
-      50% { opacity: 0.35; }
+      50% { opacity: 0.3; }
     }
-    @keyframes floatBolt {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-4px); }
-    }
-    @keyframes shimmerBar {
-      0%, 100% { opacity: 0.75; }
-      50% { opacity: 1; }
-    }
-    .pulse { animation: pulseDot 2.2s ease-in-out infinite; }
-    .bolt-group { animation: floatBolt 3.6s ease-in-out infinite; }
-    .top-bar { animation: shimmerBar 3s ease-in-out infinite; }
+    .pulse { animation: pulseOpacity 2.2s ease-in-out infinite; }
   </style>
 
-  <!-- Card Base -->
-  <rect x="2" y="2" width="916" height="246" rx="18" fill="url(#bgGrad)"/>
-  <rect x="2" y="2" width="916" height="246" rx="18" fill="url(#grid)"/>
-  <rect x="2" y="2" width="916" height="246" rx="18" fill="url(#glowCyan)"/>
-  <rect x="2" y="2" width="916" height="246" rx="18" fill="url(#glowViolet)"/>
-  <rect x="2" y="2" width="916" height="246" rx="18" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+  <!-- Main Frame (matches terminal.svg border & radius) -->
+  <rect x="2" y="2" width="916" height="212" rx="14" fill="url(#bgGrad)"/>
+  <rect x="2" y="2" width="916" height="212" rx="14" fill="url(#grid)"/>
+  <rect x="2" y="2" width="916" height="212" rx="14" fill="url(#centerGlow)"/>
+  <rect x="2" y="2" width="916" height="212" rx="14" fill="none" stroke="#293246" stroke-width="1.5"/>
 
-  <!-- Top Accent Line -->
-  <rect class="top-bar" x="36" y="2" width="240" height="3" rx="1.5" fill="url(#accentGrad)"/>
+  <!-- Top Center Glowing Accent Bar -->
+  <rect x="350" y="2" width="220" height="2.5" rx="1.25" fill="url(#accentGrad)"/>
 
-  <!-- Status Badge -->
-  <rect x="36" y="26" width="356" height="28" rx="14" fill="#131b2e" stroke="#2a3655" stroke-width="1"/>
-  <circle class="pulse" cx="53" cy="40" r="4.5" fill="#10b981"/>
-  <text x="67" y="44" class="mono" font-size="11.5" font-weight="600" fill="#94a3b8" letter-spacing="0.6">SYSTEM ONLINE  •  TÜRKİYE  •  OPEN TO BUILD</text>
+  <!-- Decorative Symmetrical Cyber Wing Lines -->
+  <rect x="76" y="88" width="160" height="1.5" fill="url(#lineLeft)"/>
+  <circle cx="242" cy="88.75" r="2.5" fill="#00f7ff" opacity="0.8"/>
+  <rect x="684" y="88" width="160" height="1.5" fill="url(#lineRight)"/>
+  <circle cx="678" cy="88.75" r="2.5" fill="#ec4899" opacity="0.8"/>
 
-  <!-- Main Name & Handle -->
-  <text x="36" y="102" class="sans" font-size="40" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">MUHARREM ÜNAL</text>
-  <rect x="408" y="72" width="126" height="34" rx="9" fill="#191636" stroke="#7c3aed" stroke-opacity="0.7" stroke-width="1.2"/>
-  <text x="471" y="94" text-anchor="middle" class="mono" font-size="15.5" font-weight="700" fill="#00f7ff">@mugoexe</text>
+  <!-- Top Status Pill (centered at x=460) -->
+  <rect x="266" y="22" width="388" height="26" rx="13" fill="#13192b" stroke="#27324a" stroke-width="1"/>
+  <circle class="pulse" cx="285" cy="35" r="4" fill="#10b981"/>
+  <text x="468" y="39" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#94a3b8" letter-spacing="1.1">AI &amp; FULL-STACK ENGINEER  •  SYSTEM ARCHITECT</text>
 
-  <!-- Subtitle -->
-  <text x="36" y="135" class="sans" font-size="17.5" font-weight="600" fill="#c4b5fd">AI &amp; Full-Stack Developer  •  System Architect  •  Applied Deep Learning</text>
+  <!-- Centerpiece Brand Title: MUGO.EXE -->
+  <text x="460" y="106" text-anchor="middle" class="sans" font-size="52" font-weight="900" letter-spacing="3">
+    <tspan fill="#f8fafc">MUGO</tspan><tspan fill="url(#accentGrad)">.EXE</tspan>
+  </text>
 
-  <!-- Tagline (cleanly bounded left of emblem) -->
-  <text x="36" y="163" class="sans" font-size="13.8" fill="#94a3b8">Kaynak atıflı RAG platformları, derin öğrenme modelleri ve ölçeklenebilir web sistemleri inşa ediyorum.</text>
+  <!-- Clean Tagline -->
+  <text x="460" y="138" text-anchor="middle" class="sans" font-size="14.5" font-weight="500" fill="#94a3b8">
+    Building Intelligent Web Platforms, RAG Studios &amp; Applied Deep Learning Systems
+  </text>
 
-  <!-- Tech Stack Pills with Pure Vector Dots -->
-  <g transform="translate(36, 190)">
-    <rect x="0" y="0" width="192" height="32" rx="8" fill="#0f172a" stroke="#00f7ff" stroke-opacity="0.4" stroke-width="1"/>
-    <circle cx="18" cy="16" r="4" fill="#00f7ff"/>
-    <text x="103" y="20.5" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#67e8f9">Next.js &amp; TypeScript</text>
+  <!-- Bottom Symmetrical Tech Pills (total width 772px -> starts at x=74, ends at x=846) -->
+  <!-- Pill 1 (w=180) -->
+  <rect x="74" y="162" width="180" height="30" rx="8" fill="#101626" stroke="#00f7ff" stroke-opacity="0.35" stroke-width="1"/>
+  <circle cx="91" cy="177" r="3.5" fill="#00f7ff"/>
+  <text x="171" y="181" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#67e8f9">Next.js • TypeScript</text>
 
-    <rect x="204" y="0" width="196" height="32" rx="8" fill="#0f172a" stroke="#a855f7" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="222" cy="16" r="4" fill="#a855f7"/>
-    <text x="309" y="20.5" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#d8b4fe">PyTorch &amp; RAG Studio</text>
+  <!-- Pill 2 (w=202) -->
+  <rect x="266" y="162" width="202" height="30" rx="8" fill="#101626" stroke="#a855f7" stroke-opacity="0.38" stroke-width="1"/>
+  <circle cx="283" cy="177" r="3.5" fill="#a855f7"/>
+  <text x="374" y="181" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#d8b4fe">PyTorch • Deep Learning</text>
 
-    <rect x="412" y="0" width="180" height="32" rx="8" fill="#0f172a" stroke="#ec4899" stroke-opacity="0.4" stroke-width="1"/>
-    <circle cx="430" cy="16" r="4" fill="#ec4899"/>
-    <text x="509" y="20.5" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#f9a8d4">FastAPI &amp; Prisma</text>
+  <!-- Pill 3 (w=162) -->
+  <rect x="480" y="162" width="162" height="30" rx="8" fill="#101626" stroke="#ec4899" stroke-opacity="0.35" stroke-width="1"/>
+  <circle cx="497" cy="177" r="3.5" fill="#ec4899"/>
+  <text x="568" y="181" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#f9a8d4">FastAPI • RAG AI</text>
 
-    <rect x="604" y="0" width="244" height="32" rx="8" fill="#0f172a" stroke="#10b981" stroke-opacity="0.4" stroke-width="1"/>
-    <circle cx="622" cy="16" r="4" fill="#10b981"/>
-    <text x="733" y="20.5" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#6ee7b7">PostgreSQL • Redis • Docker</text>
-  </g>
-
-  <!-- Right Decorative Pixel/Cyber Emblem -->
-  <g class="bolt-group" transform="translate(766, 26)">
-    <rect x="12" y="8" width="104" height="104" rx="22" fill="#13132b" stroke="url(#borderGrad)" stroke-width="1.5"/>
-    <!-- Corner Pixel Accents -->
-    <rect x="22" y="18" width="6" height="6" fill="#00f7ff" opacity="0.75"/>
-    <rect x="100" y="18" width="6" height="6" fill="#a855f7" opacity="0.75"/>
-    <rect x="22" y="96" width="6" height="6" fill="#ec4899" opacity="0.75"/>
-    <rect x="100" y="96" width="6" height="6" fill="#00f7ff" opacity="0.75"/>
-    <!-- Stylized Lightning Bolt -->
-    <polygon points="71,24 44,63 62,63 55,95 85,54 66,54" fill="url(#accentGrad)"/>
-    <text x="64" y="131" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#64748b" letter-spacing="1.6">LOGIC &gt; COPY</text>
-  </g>
+  <!-- Pill 4 (w=192) -->
+  <rect x="654" y="162" width="192" height="30" rx="8" fill="#101626" stroke="#10b981" stroke-opacity="0.35" stroke-width="1"/>
+  <circle cx="671" cy="177" r="3.5" fill="#10b981"/>
+  <text x="757" y="181" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#6ee7b7">PostgreSQL • Redis • S3</text>
 </svg>
